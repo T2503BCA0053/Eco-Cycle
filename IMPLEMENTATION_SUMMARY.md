@@ -1,3 +1,5 @@
+> Historical UI reference only. Start with the updated README.md for current setup, auth, security and demo limitations.
+
 # 📋 Responsive Design Implementation Summary
 
 ## 🎯 Project Completion Status: ✅ 100% COMPLETE

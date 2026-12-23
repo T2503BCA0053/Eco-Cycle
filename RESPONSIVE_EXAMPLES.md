@@ -1,3 +1,5 @@
+> Historical UI reference only. Start with the updated README.md for current setup, auth, security and demo limitations.
+
 # Responsive Component Examples
 
 ## 🎯 How to Make Your Components Responsive
